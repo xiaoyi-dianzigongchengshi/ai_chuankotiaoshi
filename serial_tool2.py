@@ -21,7 +21,7 @@ TIMEOUT = 1
 COLLECT_DURATION = 5.0  # 每次收集多少秒的数据发给 AI
 
 # 【必填】请填入你的智谱 AI API KEY
-API_KEY = "c0aa068d733c4785a01f8cdcb856a087.HrBDKgar1SicpVQs"
+API_KEY = "xxxxxxxxxxxxxxxx"
 
 client = ZhipuAI(api_key=API_KEY)
 

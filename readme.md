@@ -1,0 +1,1 @@
+该python需要使用在文件夹下用终端打开输入:python serial_tool2.py来进行运行
